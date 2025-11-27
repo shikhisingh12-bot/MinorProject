@@ -1,0 +1,371 @@
+/* Base Reset and Body */
+body {
+    background: linear-gradient(120deg, #eaf6fb 0%, #f9fbe5 100%);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #223045;
+    margin: 0;
+    min-height: 100vh;
+    background: url('dashboard_bg.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+/* Headings */
+h1, h2, h3 {
+    color: #2460be;
+    text-align: center;
+    margin-top: 34px;
+    margin-bottom: 16px;
+}
+
+/* Forms and tables center and card-like */
+form, table, .card, .container {
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 14px rgba(36, 96, 190, 0.09);
+    max-width: 480px;
+    margin: 32px auto 24px auto;
+    padding: 22px 28px;
+}
+
+/* Input fields */
+input[type="text"], input[type="password"], input[type="email"], input[type="number"], select, textarea {
+    width: 100%;
+    padding: 9px 12px;
+    margin: 8px 0 20px 0;
+    border: 1px solid #95b8e7;
+    border-radius: 4px;
+    font-size: 15px;
+    box-sizing: border-box;
+    font-family: inherit;
+}
+input:focus, select:focus, textarea:focus {
+    border-color: #2460be;
+    outline: none;
+}
+
+/* Submit and Button */
+input[type="submit"], button {
+    background: linear-gradient(90deg, #2460be 70%, #16998a 100%);
+    color: #fff;
+    border: none;
+    padding: 12px 34px;
+    border-radius: 4px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 2px 10px #dbe9fa;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+    transition: background 0.2s;
+}
+input[type="submit"]:hover, button:hover {
+    background: linear-gradient(90deg, #16998a 60%, #2460be 100%);
+    color: #fff;
+}
+
+label {
+    font-weight: 500;
+    color: #2b334c;
+    margin-bottom: 8px;
+    display: block;
+}
+
+/* Tables */
+table {
+    border-collapse: collapse;
+    width: 98%;
+    margin-bottom: 24px;
+    font-size: 15px;
+}
+th, td {
+    padding: 12px;
+    border-bottom: 1px solid #dde7f4;
+}
+th {
+    background: #e8f2fd;
+    color: #1660b8;
+    font-weight: 600;
+}
+tr:nth-child(even) {
+    background: #fafcff;
+}
+tr:hover {
+    background: #e8f6ff;
+}
+
+/* Messages and Status colors */
+.success, .message, p[style], .status-authentic {
+    color: #169939 !important;
+    font-weight: bold;
+}
+.error, .failed, .status-expired, .status-failed {
+    color: #d9534c !important;
+    font-weight: bold;
+}
+.status-not {
+    color: #6a7682;
+}
+/* For status rendering in tables via CSS class */
+b.status-authentic { color: #169939; }
+b.status-expired { color: #d9534c; }
+b.status-failed { color: #ea7d00; }
+b.status-active { color: #168c86; }
+
+/* Links */
+a {
+    color: #1660b8;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.15s;
+}
+a:hover {
+    color: #16998a;
+    text-decoration: underline;
+}
+
+/* Container for centering extras */
+.container {
+    max-width: 700px;
+    margin: 0 auto;
+    margin-top: 38px;
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 18px #dde3f7;
+    padding: 42px 32px 18px 32px;
+}
+/* Dashboard main container */
+.dashboard-container {
+    max-width: 900px;
+    margin: 56px auto 0 auto;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 3px 22px rgba(36,96,190,0.12);
+    padding: 42px 38px 32px 38px;
+    text-align: center;
+}
+
+/* Dashboard headline */
+.dashboard-container h2,
+.dashboard-container h1 {
+    color: #2460be;
+    font-size: 2.6rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 34px;
+}
+
+/* Dashboard navigation bar */
+.dashboard-menu {
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 22px;
+    font-size: 1.25rem;
+}
+
+.dashboard-menu a {
+    color: #1660b8;
+    background: #ecf4ff;
+    text-decoration: none;
+    font-weight: 500;
+    border-radius: 6px;
+    padding: 10px 32px;
+    transition: background 0.2s, color 0.15s;
+    box-shadow: 0 2px 6px #e7f0ff;
+    border: 1px solid #dde7f4;
+}
+
+.dashboard-menu a:hover {
+    background: #dbeafe;
+    color: #16998a;
+    text-decoration: underline;
+}
+.dashboard-block {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 36px 0;
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 0 4px 30px #dde2eb;
+}
+
+.dashboard-menu-arranged {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 40px;
+    justify-items: center;
+    align-items: stretch;
+}
+
+.dashboard-menu-arranged a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e9f2fd;
+    color: #2460be;
+    font-size: 2rem;
+    font-weight: 600;
+    text-decoration: none;
+    min-height: 120px;
+    border-radius: 14px;
+    box-shadow: 0 2px 12px #d2e2fd;
+    transition: background 0.2s, color 0.15s, box-shadow 0.2s;
+    width: 95%;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.dashboard-menu-arranged a:hover {
+    background: #dbeafe;
+    color: #16998a;
+    box-shadow: 0 4px 16px #b3cffa;
+}
+
+@media(max-width:900px){
+    .dashboard-block { max-width: 98vw;}
+    .dashboard-menu-arranged {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    .dashboard-menu-arranged a {
+        font-size: 1.22rem;
+        min-height: 64px;
+    }
+}
+
+
+@media(max-width:900px){
+    .dashboard-menu-arranged {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+    .dashboard-menu-arranged a {
+        width: 98vw;
+        padding: 18px 2vw;
+        font-size: 1.2rem;
+    }
+}
+.center-dialog {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 50vh;
+    text-align: center;
+}
+body {
+    background: linear-gradient(120deg, #ecf4fa 0%, #f9fbe6 100%);
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #223045;
+    margin: 0;
+    min-height: 100vh;
+}
+
+.center-dialog {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 60vh;
+    text-align: center;
+}
+
+.alert-box {
+    display: inline-block;
+    padding: 38px 44px;
+    border-radius: 18px;
+    box-shadow: 0 4px 32px #dbe4f5;
+    font-size: 2rem;
+    font-weight: 600;
+    margin-top: 42px;
+    margin-bottom: 24px;
+    background: #fff;
+}
+
+.alert-icon {
+    font-size: 4rem;
+    vertical-align: middle;
+    display: block;
+    margin-bottom: 16px;
+    line-height: 1;
+}
+
+.status-authentic { color: #169939; border:2px solid #169939; }
+.status-expired { color: #d7534c; border:2px solid #d7534c;}
+.status-failed { color: #ea7d00; border:2px solid #ea7d00;}
+
+.alert-text {
+    display:block;
+    margin-top:8px;
+    font-size: 2rem;
+}
+
+.alert-action {
+    background: #e9f2fd;
+    color: #2460be;
+    text-decoration: none;
+    font-size: 1.1rem;
+    padding: 12px 36px;
+    border-radius: 10px;
+    margin-top: 10px;
+    box-shadow:0 2px 12px #dbe4f5;
+    font-weight: bold;
+    transition:.2s;
+    border:none;
+    display:inline-block;
+}
+.alert-action:hover {
+    background:#dbeafe;
+    color:#16998a;
+}
+
+
+.alert-box {
+    display: inline-block;
+    padding: 38px 44px;
+    border-radius: 18px;
+    box-shadow: 0 4px 32px #dbe4f5;
+    font-size: 2rem;
+    font-weight: 600;
+    margin-top: 42px;
+    margin-bottom: 24px;
+    background: #fff;
+}
+
+.alert-icon {
+    font-size: 4rem;
+    vertical-align: middle;
+    display: block;
+    margin-bottom: 16px;
+    line-height: 1;
+}
+
+.status-authentic { color: #169939; border:2px solid #169939; }
+.status-expired { color: #d7534c; border:2px solid #d7534c;}
+.status-failed { color: #ea7d00; border:2px solid #ea7d00;}
+
+.alert-text {
+    display:block;
+    margin-top:8px;
+    font-size: 2rem;
+}
+
+.alert-action {
+    background: #e9f2fd;
+    color: #2460be;
+    text-decoration: none;
+    font-size: 1.2rem;
+    padding: 12px 36px;
+    border-radius: 10px;
+    margin-top: 10px;
+    box-shadow:0 2px 12px #dbe4f5;
+    font-weight: bold;
+    transition:.2s;
+}
+.alert-action:hover {
+    background:#dbeafe;
+    color:#16998a;
+}
+
+
